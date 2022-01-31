@@ -52,6 +52,59 @@ Dentro de comentários, coloque longas _URLs_ em suas próprias linhas se necess
                with very_long_second_expression_function() as beans:
                    place_order(beans, spam)
 
+### 1.3 Parênteses
+
+Use parênteses moderadamente.
+
+É válido, mas não uma regra, usar parênteses em volta de tuplas. Não use parênteses em declarações de _return_ ou declarações de condições, ao menos que o uso seja para continuação implícita de linha ou para indicar uma tupla.
+
+     Sim: if foo:
+              bar()
+          while x:
+              x = bar()
+          if x and y:
+              bar()
+          if not x:
+              bar()
+          # Para uma tupla de 1 item, os ()s são mais visualmente óbvios que a vírgula.
+          onesie = (foo,)
+          return foo
+          return spam, beans
+          return (spam, beans)
+          for (x, y) in dict.items(): ...
+
+     Não:  if (x):
+              bar()
+          if not(x):
+              bar()
+          return (foo)
+
+### 1.4 Vírgulas à direita em sequências de itens?
+
+Vírgulas à direita em sequências de itens são recomendadas somente quando `]`, `)` ou `}` são fechados em uma linha diferente à do elemento final.
+
+     Yes:   golomb3 = [0, 1, 3]
+     Yes:   golomb4 = [
+                0,
+                1,
+                4,
+                6,
+             ]
+
+     No:    golomb4 = [
+                0,
+                1,
+                4,
+                6
+            ]
+
+### 1.5 Linhas em branco
+
+Duas linhas em branco após definições _top-level_ , sejam as definições funções ou classe. Uma linha em branco entre definições de métodos e entre a linha `class` e o primeiro método. Nenhuma linha em branco em seguida da linha `def`. Use linhas em branco conforme julgue necessário dentro de funções e métodos.
+
+### 1.6 Espaços
+
+
 
 
 
