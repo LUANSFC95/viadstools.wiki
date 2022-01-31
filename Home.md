@@ -2,11 +2,11 @@ Welcome to the viadstools wiki!
 
 # Padrão de código (Python)
 
-#### 1.1 Ponto e vírgula
+### 1.1 Ponto e vírgula
 
 Não termine suas linhas com ponto e vírgula, e não use ponto e vírgula para colocar duas condições na mesma linha.
 
-#### 1.2 O comprimento de uma linha deve ter no máximo 80 caracteres.
+### 1.2 O comprimento de uma linha deve ter no máximo 80 caracteres.
 
 Exceções para o limite de 80 caracteres:
 
