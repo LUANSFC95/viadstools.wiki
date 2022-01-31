@@ -140,8 +140,36 @@ Envolva operadores binários com um único espaço em ambos os lados para `(=)`,
 
      Não:  x<1
 
+Nunca use espaços em `=` quando passar argumentos _keyword_ ou definir um valor de parâmetro _default_.
 
+     Sim: def complex(real, imag=0.0): return Magic(r=real, i=imag)
+     Sim: def complex(real, imag: float = 0.0): return Magic(r=real, i=imag)
 
+     Não:  def complex(real, imag = 0.0): return Magic(r = real, i = imag)
+     Não:  def complex(real, imag: float=0.0): return Magic(r = real, i = imag)
+
+Não use espaços para alinhar tokens verticalmente (aplica-se a `:`, `#`, `=`, etc.):
+
+     Yes:
+       foo = 1000  # comentário
+       long_name = 2  # comentário que não deveria estar alinhado
+
+       dictionary = {
+           'foo': 1,
+           'long_name': 2,
+       }
+
+     No:
+       foo       = 1000  # comentário
+       long_name = 2     # comentário que não deveria estar alinhado
+
+       dictionary = {
+           'foo'      : 1,
+           'long_name': 2,
+       }
+
+### 1.7 Comentários e Docstrings
+ 
 
 
 
