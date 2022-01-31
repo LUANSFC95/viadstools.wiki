@@ -15,6 +15,8 @@ Exceções para o limite de 80 caracteres:
 
 Não use barra invertida para continuação de linha, exceto para condições com _with_ que requerem três ou mais gerenciadores de contexto.
 
+Faça uso da junção implícita dentro de parênteses, chaves e colchetes do Python
+
 
 
 
