@@ -17,7 +17,7 @@ Não use barra invertida para continuação de linha, exceto para condições co
 
 Faça uso da [junção implícita dentro de parênteses, chaves e colchetes](https://docs.python.org/3/reference/lexical_analysis.html#implicit-line-joining) do Python. Se necessário, você pode adicionar um par extra de parênteses em torno da expressão.
 
-     Yes: foo_bar(self, width, height, color='black', design=None, x='foo',
+     Sim: foo_bar(self, width, height, color='black', design=None, x='foo',
                  emphasis=None, highlight=0)
 
           if (width == 0 and height == 0 and
@@ -25,13 +25,40 @@ Faça uso da [junção implícita dentro de parênteses, chaves e colchetes](htt
 
 Quando uma string literal não couber em uma única linha, use parênteses para junção implícita.
 
-     x = ('This will build a very long long '
-          'long long long long long long string')
+     x = ('Isto vai criar uma string muito '
+          'muito muito muito muito muito muito longa')
 
 Dentro de comentários, coloque longas _URLs_ em suas próprias linhas se necessário.
 
-     Yes:  # See details at
+     Sim:  # Veja detalhes em
            # http://www.example.com/us/developer/documentation/api/content/v2.0/csv_file_name_extension_full_specification.html
+
+     Não:  # Veja detalhes em
+          # http://www.example.com/us/developer/documentation/api/content/\
+          # v2.0/csv_file_name_extension_full_specification.html
+
+É permitido usar continuação por barras invertidas quando definimos uma condição com _with_ cuja expressão abrange três ou mais linhas. Para expressões com duas linhas, use um _with_ aninhado:
+
+     Sim:  with very_long_first_expression_function() as spam, \
+                very_long_second_expression_function() as beans, \
+                third_thing() as eggs:
+               place_order(eggs, beans, spam, beans) 
+
+     Não:  with VeryLongFirstExpressionFunction() as spam, \
+               VeryLongSecondExpressionFunction() as beans:
+            PlaceOrder(beans, spam)
+
+     Sim:  with very_long_first_expression_function() as spam:
+               with very_long_second_expression_function() as beans:
+                   place_order(beans, spam)
+
+
+
+
+
+
+
+
 
 
 
