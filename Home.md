@@ -102,7 +102,41 @@ Vírgulas à direita em sequências de itens são recomendadas somente quando `]
 
 Duas linhas em branco após definições _top-level_ , sejam as definições funções ou classe. Uma linha em branco entre definições de métodos e entre a linha `class` e o primeiro método. Nenhuma linha em branco em seguida da linha `def`. Use linhas em branco conforme julgue necessário dentro de funções e métodos.
 
-### 1.6 Espaços
+### 1.6 Espaços em branco
+
+Siga as regras da tipografia padrão para o uso de espaços em branco em torno da pontuação.
+
+Sem espaços em branco dentro de parênteses, chaves ou colchetes.
+
+     Sim: spam(ham[1], {'eggs': 2}, [])
+
+     Não:  spam( ham[ 1 ], { 'eggs': 2 }, [ ] )
+
+Sem espaços em branco antes de vírgula, ponto e vírgula ou dois pontos. Use espaço em branco depois de vírgula, ponto e vírgula ou dois pontos, exceto no final de uma linha.
+
+     Sim: if x == 4:
+              print(x, y)
+          x, y = y, x
+
+     Não:  if x == 4 :
+              print(x , y)
+          x , y = y , x
+
+Sem espaço em branco antes de abrir parêntese, chave ou colchete que inicia um argumento de `list`, `index`, `slice`.
+
+     Sim: spam(1)
+
+     Não:  spam (1)
+
+     Sim: dict['key'] = list[index]
+
+     Não:  dict ['key'] = list [index]
+
+
+
+
+
+
 
 
 
