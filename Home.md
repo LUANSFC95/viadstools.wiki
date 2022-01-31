@@ -13,7 +13,7 @@ Exceções para o limite de 80 caracteres:
 - Longos _imports_
 - _URLSs_ e _paths_
 
-Não use barra invertida para continuação de linha, exceto para condições com _with_ que requerem três ou mais gerenciadores de contexto.
+Não use barra invertida para continuação de linha, exceto para condições com `with` que requerem três ou mais gerenciadores de contexto.
 
 Faça uso da [junção implícita dentro de parênteses, chaves e colchetes](https://docs.python.org/3/reference/lexical_analysis.html#implicit-line-joining) do Python. Se necessário, você pode adicionar um par extra de parênteses em torno da expressão.
 
@@ -37,7 +37,7 @@ Dentro de comentários, coloque longas _URLs_ em suas próprias linhas se necess
           # http://www.example.com/us/developer/documentation/api/content/\
           # v2.0/csv_file_name_extension_full_specification.html
 
-É permitido usar continuação por barras invertidas quando definimos uma condição com _with_ cuja expressão abrange três ou mais linhas. Para expressões com duas linhas, use um _with_ aninhado:
+É permitido usar continuação por barras invertidas quando definimos uma condição com `with` cuja expressão abrange três ou mais linhas. Para expressões com duas linhas, use um `with` aninhado:
 
      Sim:  with very_long_first_expression_function() as spam, \
                 very_long_second_expression_function() as beans, \
@@ -56,7 +56,7 @@ Dentro de comentários, coloque longas _URLs_ em suas próprias linhas se necess
 
 Use parênteses moderadamente.
 
-É válido, mas não uma regra, usar parênteses em volta de tuplas. Não use parênteses em declarações de _return_ ou declarações de condições, ao menos que o uso seja para continuação implícita de linha ou para indicar uma tupla.
+É válido, mas não uma regra, usar parênteses em volta de tuplas. Não use parênteses em declarações de `return` ou declarações de condições, ao menos que o uso seja para continuação implícita de linha ou para indicar uma tupla.
 
      Sim: if foo:
               bar()
