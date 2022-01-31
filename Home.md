@@ -15,8 +15,7 @@ Exceções para o limite de 80 caracteres:
 
 Não use barra invertida para continuação de linha, exceto para condições com _with_ que requerem três ou mais gerenciadores de contexto.
 
-Faça uso da [junção implícita dentro de parênteses, chaves e colchetes] 
-(https://docs.python.org/3/reference/lexical_analysis.html#implicit-line-joining) do Python. Se necessário, você pode adicionar um par extra de parênteses em torno da expressão.
+Faça uso da [junção implícita dentro de parênteses, chaves e colchetes] (https://docs.python.org/3/reference/lexical_analysis.html#implicit-line-joining) do Python. Se necessário, você pode adicionar um par extra de parênteses em torno da expressão.
 
      Yes: foo_bar(self, width, height, color='black', design=None, x='foo',
                  emphasis=None, highlight=0)
