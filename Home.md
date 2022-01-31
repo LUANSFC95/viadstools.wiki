@@ -150,7 +150,7 @@ Nunca use espaços em `=` quando passar argumentos _keyword_ ou definir um valor
 
 Não use espaços para alinhar tokens verticalmente (aplica-se a `:`, `#`, `=`, etc.):
 
-     Yes:
+     Sim:
        foo = 1000  # comentário
        long_name = 2  # comentário que não deveria estar alinhado
 
@@ -159,7 +159,7 @@ Não use espaços para alinhar tokens verticalmente (aplica-se a `:`, `#`, `=`, 
            'long_name': 2,
        }
 
-     No:
+     Não:
        foo       = 1000  # comentário
        long_name = 2     # comentário que não deveria estar alinhado
 
