@@ -23,6 +23,16 @@ Faça uso da [junção implícita dentro de parênteses, chaves e colchetes](htt
           if (width == 0 and height == 0 and
               color == 'red' and emphasis == 'strong'):    
 
+Quando uma string literal não couber em uma única linha, use parênteses para junção implícita.
+
+     x = ('This will build a very long long '
+          'long long long long long long string')
+
+Dentro de comentários, coloque longas _URLs_ em suas próprias linhas se necessário.
+
+     Yes:  # See details at
+           # http://www.example.com/us/developer/documentation/api/content/v2.0/csv_file_name_extension_full_specification.html
+
 
 
 
