@@ -132,6 +132,14 @@ Sem espaço em branco antes de abrir parêntese, chave ou colchete que inicia um
 
      Não:  dict ['key'] = list [index]
 
+Sem espaço em branco à direita.
+
+Envolva operadores binários com um único espaço em ambos os lados para `(=)`, comparações (`==, <, >, !=, <>, <=, >=, in, not in, is, is not`), e Booleanos (`and, or, not`). Use seu melhor julgamento para inserção de espaços em torno de operadores aritméticos (`+, -, *, /, //, %, **, @`).
+
+     Sim: x == 1
+
+     Não:  x<1
+
 
 
 
