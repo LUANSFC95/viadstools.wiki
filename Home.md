@@ -180,7 +180,7 @@ O Python utiliza _docstrings_ para documentar códigos. Uma _docstring_ é uma _
 
 #### 1.8.2 Módulos
 
-     Os arquivos devem começar com uma _docstring_ descrevendo o conteúdo e usabilidade do módulo.
+     Os arquivos devem começar com uma _docstring_ descrevendo o conteúdo e usabilidade do módulo em português.
 
      """Uma única linha resumo do módulo ou programa, terminando com um ponto final.
 
@@ -193,6 +193,20 @@ O Python utiliza _docstrings_ para documentar códigos. Uma _docstring_ é uma _
        foo = ClassFoo()
        bar = foo.FunctionBar()
      """
+ 
+#### 1.8.3 Funções e Métodos
+
+Nesta seção, _função_ significa método, função ou geradores.
+
+Uma função deve conter uma _docstring_, a não ser que atenda todos os seguintes critérios:
+
+- não visível externamente
+- muito curta 
+- óbvia 
+
+Uma _docstring_ deve dar informações suficientes para para escrevermos umas chamada à função sem precisar ler seu código. A _dcstring_ deve descrever a sintaxe de chamada da função e sua semântica, mas não seus detalhes de implementação, a não ser que esses detalhes sejam relevantes para saber como a função é usada. 
+
+A _docstring_ deve ser usada no estilo descritivo (`"""Conta o número de linhas de uma tabela"""`). A _docstring_ para um descritor de dado `@property` 
  
 
 
