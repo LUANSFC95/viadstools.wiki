@@ -172,9 +172,27 @@ Não use espaços para alinhar tokens verticalmente (aplica-se a `:`, `#`, `=`, 
 
 Tente utilizar as regras certas  para _docstrings_ de métodos, módulos, funções e comentários em linha.
 
-### 1.8 Docstrings
+### 1.8 Comentários e Docstrings
 
-O Python utiliza _docstrings_ para documentar códigos. Uma _docstring_ é uma _string_ que é a primeira declaração em um pacote, módulo, classe ou função. Essas _strings_ podem ser extraídas automaticamente através do membro `__doc__` do objeto e são usadas pelo `pydoc`. Sempre use o formato de três aspas duplas `"""` para _docstrings_ (de acordo com [PEP 257](https://www.python.org/dev/peps/pep-0257/)).
+#### 1.8.1 Docstrings 
+
+O Python utiliza _docstrings_ para documentar códigos. Uma _docstring_ é uma _string_ que é a primeira declaração em um pacote, módulo, classe ou função. Essas _strings_ podem ser extraídas automaticamente através do membro `__doc__` do objeto e são usadas pelo `pydoc`. Sempre use o formato de três aspas duplas `"""` para _docstrings_ (de acordo com [PEP 257](https://www.python.org/dev/peps/pep-0257/)). Uma _docstring_ deve ser organizada como uma linha de resumo (uma única linha não excedendo 80 caracteres) terminada por uma vírgula, ponto de interrogação ou exclamação. Quando houver necessidade de uma descrição maior (ideal), essa linha deve ser seguida por uma linha em branco, que é seguida pelo resto da _docstring_. começando no mesmo alinhamento da primeira aspa dupla da primeira linha. Abaixo mais algumas dicas de formatação de docstring.
+
+#### 1.8.2 Módulos
+
+     Os arquivos devem começar com uma _docstring_ descrevendo o conteúdo e usabilidade do módulo.
+
+     """Uma única linha resumo do módulo ou programa, terminando com um ponto final.
+
+     Deixe uma linha em branco. O resto desta docstring deve conter uma descrição
+     geral do módulo ou programa. Opcionalmente, pode conter uma breve descrição
+     de classes e funções exportadas e/ou exemplos de usabilidade.
+
+       Exemplo típico de uso:
+
+       foo = ClassFoo()
+       bar = foo.FunctionBar()
+     """
  
 
 
