@@ -169,6 +169,12 @@ Não use espaços para alinhar tokens verticalmente (aplica-se a `:`, `#`, `=`, 
        }
 
 ### 1.7 Comentários e Docstrings
+
+Tente utilizar as regras certas  para _docstrings_ de métodos, módulos, funções e comentários em linha.
+
+### 1.8 Docstrings
+
+O Python utiliza _docstrings_ para documentar códigos. Uma _docstring_ é uma _string_ que é a primeira declaração em um pacote, módulo, classe ou função. Essas _strings_ podem ser extraídas automaticamente através do membro `__doc__` do objeto e são usadas pelo `pydoc`. Sempre use o formato de três aspas duplas `"""` para _docstrings_ (de acordo com [PEP 257](https://www.python.org/dev/peps/pep-0257/)).
  
 
 
