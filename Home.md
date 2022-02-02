@@ -180,7 +180,7 @@ O Python utiliza _docstrings_ para documentar códigos. Uma _docstring_ é uma _
 
 #### 1.8.2 Módulos
 
-     Os arquivos devem começar com uma _docstring_ descrevendo o conteúdo e usabilidade do módulo em português.
+Os arquivos devem começar com uma _docstring_ descrevendo o conteúdo e usabilidade do módulo em português.
 
      """Uma única linha resumo do módulo ou programa, terminando com um ponto final.
 
