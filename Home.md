@@ -228,7 +228,7 @@ Liste todas as exceções que são relevantes para a interface seguida por uma d
          """Busca linhas de uma SmallTable.
 
          Recupera as linhas pertencentes às chaves fornecidas da instância Table 
-         representada por table_hand. Chaves string serão formadatas em UTF-8.
+         representada por table_hand. Chaves string serão formatadas em UTF-8.
 
          Args:
              table_handle:
@@ -254,6 +254,29 @@ Liste todas as exceções que são relevantes para a interface seguida por uma d
          Raises:
              IOError: Um erro ocorreu ao acessar a smalllltable.
          """
+
+#### 1.8.4 Classes
+
+Classes devem ter uma _docstring_ abaixo da definição da classe. Se sua classe tem atributos públicos, eles devem ser documentados aqui na seção `Atributos` e seguir a mesma formatação de _Args_ na seção _Funções e Métodos_.
+
+     class SampleClass:
+         """Resumo da classe aqui.
+
+         Informação detalhada da classe....
+         Informação detalhada da classe....
+
+         Attributes:
+             likes_spam: Um boolenao indicando se gostamos de SPAM ou não.
+             eggs: Um inteiro que representa a ontagem de ovos que coAn integer count of the eggs we have laid.
+         """
+
+         def __init__(self, likes_spam: bool = False):
+             """Inicia SampleClass com blah."""
+             self.likes_spam = likes_spam
+             self.eggs = 0
+
+         def public_method(self):
+             """Performa a operação blah."""
 
 
  
