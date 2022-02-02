@@ -206,7 +206,7 @@ Uma função deve conter uma _docstring_, a não ser que atenda todos os seguint
 
 Uma _docstring_ deve dar informações suficientes para para escrevermos umas chamada à função sem precisar ler seu código. A _dcstring_ deve descrever a sintaxe de chamada da função e sua semântica, mas não seus detalhes de implementação, a não ser que esses detalhes sejam relevantes para saber como a função é usada. 
 
-A _docstring_ deve ser usada no estilo descritivo (`"""Conta o número de linhas de uma tabela"""`). A _docstring_ para um descritor de dado `@property` deve usar o mesmo estilo que a _docstring_ para um atributo ou argumento de uma função (`"""O caminho da tabela"""` ao invés de `"""Retorna o caminho da tabela"""`).
+A _docstring_ deve ser usada no estilo descritivo (`"""Conta o número de linhas de uma tabela"""`). A _docstring_ para um descritor de dado `@property` deve usar o mesmo estilo que a _docstring_ para um atributo ou [argumento de uma função](args) (`"""O caminho da tabela"""` ao invés de `"""Retorna o caminho da tabela"""`).
 
 Um método que sobrescreve um método de uma classe base pode ter uma _docstring_ simples mandando o leitor para para a _docstring_ do método sobrescrito, como por exemplo `"""Veja a classe base"""`. A ideia é que não há necessidade de repetir múltiplos valores de documentação que já esteja presente na _docstring_ do método base. Entretanto, se o comportamento do método de sobrescrita é substancialmente diferente do método sobrescrito, ou detalhes precisam ser expostos (por exemplo, documentar efeitos colaterais), uma _docstring com pelo menos essas diferenças é necessária no método de sobrescrita. 
 
