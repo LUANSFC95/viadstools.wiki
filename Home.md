@@ -206,7 +206,7 @@ Uma função deve conter uma _docstring_, a não ser que atenda todos os seguint
 
 Uma _docstring_ deve dar informações suficientes para para escrevermos umas chamada à função sem precisar ler seu código. A _dcstring_ deve descrever a sintaxe de chamada da função e sua semântica, mas não seus detalhes de implementação, a não ser que esses detalhes sejam relevantes para saber como a função é usada. 
 
-A _docstring_ deve ser usada no estilo descritivo (`"""Conta o número de linhas de uma tabela"""`). A _docstring_ para um descritor de dado `@property` deve usar o mesmo estilo que a _docstring_ para um atributo ou [argumento de uma função](args) (`"""O caminho da tabela"""` ao invés de `"""Retorna o caminho da tabela"""`).
+A _docstring_ deve ser usada no estilo descritivo (`"""Conta o número de linhas de uma tabela"""`). A _docstring_ para um descritor de dado `@property` deve usar o mesmo estilo que a _docstring_ para um atributo ou argumento de uma função (`"""O caminho da tabela"""` ao invés de `"""Retorna o caminho da tabela"""`).
 
 Um método que sobrescreve um método de uma classe base pode ter uma _docstring_ simples mandando o leitor para para a _docstring_ do método sobrescrito, como por exemplo `"""Veja a classe base"""`. A ideia é que não há necessidade de repetir múltiplos valores de documentação que já esteja presente na _docstring_ do método base. Entretanto, se o comportamento do método de sobrescrita é substancialmente diferente do método sobrescrito, ou detalhes precisam ser expostos (por exemplo, documentar efeitos colaterais), uma _docstring com pelo menos essas diferenças é necessária no método de sobrescrita. 
 
@@ -219,7 +219,41 @@ Lista cada parâmetro pelo nome. Uma descrição deve seguir o nome do parâmetr
 Descreva o tipo e a semântica do valor retornado. Se a função retorna somente `None`, essa seção não é necessária. Também pode ser omitida se a _dcstring_ começa com a palavra _Retorna_, (por exemplo, `"""Retorna contagem de linhas de uma tabela"""`) e se a sentença inicial é suficiente para descrever o valor retornado. Não use o "estilo NumPy", que frequentemente documenta o retorno de uma tupla como se fosse um retorno de múltiplos valores com nomes individuais (sem mencionar a tupla). Ao invés disso, descreva o valor retornado como: "Retorna a tupla (mat_a, mat_b), onde mat_a é...., e mat_b é..."
 
 #### Raises
-Liste todas as exceções que são relevantes para a interface seguida por uma descrição. Use um nome de exceção similar + vírgula + espaço ou nova linha com estilo de identação descrito em *Args*
+Liste todas as exceções que são relevantes para a interface seguida por uma descrição. Use um nome de exceção similar + vírgula + espaço ou nova linha com estilo de identação descrito em *Args*.
+
+     def fetch_smalltable_rows(table_handle: smalltable.Table,
+                               keys: Sequence[Union[bytes, str]],
+                               require_all_keys: bool = False,
+     ) -> Mapping[bytes, Tuple[str, ...]]:
+         """Busca linhas de uma SmallTable.
+
+         Recupera as linhas pertencentes às chaves fornecidas da instância Table 
+         representada por table_hand. Chaves string serão formadatas em UTF-8.
+
+         Args:
+             table_handle:
+               Uma instância smalltable.Table instance aberta.
+             keys: 
+               Uma sequência de strings representando a chave de cada linha da tabela
+               a ser recuperada. Chaves string serão formadatas em UTF-8.
+             require_all_keys: 
+               Se verdadeiro, apenas linhas com valores definidos para todas as chaves serão retornadas.
+
+         Returns:
+             Um dicionário mapeando chaves para o dado recuperado da linha correspondente da tabela.
+             Cada linha é representada como uma tupla de strings. Por exemplo: 
+
+             {b'Serak': ('Rigel VII', 'Preparer'),
+              b'Zim': ('Irk', 'Invader'),
+              b'Lrrr': ('Omicron Persei 8', 'Emperor')}
+
+             Chaves retornadas são sempre bytes. Se uma chave do argumento keys esteja 
+             faltando no dicionário, então esta linha não foi encontrada na tabela
+             (e require_all_keys deve ter sido Falso).
+
+         Raises:
+             IOError: Um erro ocorreu ao acessar a smalllltable.
+         """
 
 
  
