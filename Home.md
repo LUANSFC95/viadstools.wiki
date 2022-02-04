@@ -277,7 +277,7 @@ Classes devem ter uma _docstring_ abaixo da definição da classe. Se sua classe
          """
 
          def __init__(self, a: int, b: int):
-             """Inicia SampleClass com blah."""
+             """Inicia SampleClass."""
              self.a = a
              self.b = b
 
