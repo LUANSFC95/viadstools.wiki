@@ -2,6 +2,12 @@ Welcome to the viadstools wiki!
 
 # Padrão de código (Python)
 
+Aqui temos uma proposta de estruturação de código seguindo o [estilo proposto pelo Google](https://google.github.io/styleguide/pyguide.html). Para auto-formatção de código de acordo com esta proposta, você pode usar o [yapf](https://github.com/google/yapf).
+
+Para verificação de bugs e problemas com estilo de escrita de código, sugerimos a utilização do [Pylint](https://pylint.pycqa.org/en/latest/user_guide/run.html), com as configurações listadas neste [pylintrc](https://google.github.io/styleguide/pylintrc).
+
+As descrições nas _docstrings_ devem ser feitas utilizando o idioma português. Nomes de variáveis, funções, métodos, classes... etc não têm restrições de idioma.
+
 #### 1.1 Ponto e vírgula
 
 Não termine suas linhas com ponto e vírgula, e não use ponto e vírgula para colocar duas condições na mesma linha.
@@ -210,10 +216,10 @@ A _docstring_ deve ser usada no estilo descritivo (`"""Conta o número de linhas
 
 Um método que sobrescreve um método de uma classe base pode ter uma _docstring_ simples mandando o leitor para a _docstring_ do método sobrescrito, como por exemplo `"""Veja a classe base"""`. A ideia é que não há necessidade de repetir múltiplos valores de documentação que já estejam presentes na _docstring_ do método base. Entretanto, se o comportamento do método de sobrescrita é substancialmente diferente do método sobrescrito, ou detalhes precisam ser expostos (por exemplo, documentar efeitos colaterais), uma _docstring com pelo menos essas diferenças é necessária no método de sobrescrita. 
 
-Certos aspectos de uma função devem ser documentados em seções especiais, listados abaixo. Cada seção começa com uma linha de título, a qual termina com uma vírgula. Todas as outras seções devem manter uma identação de dois ou quatro espaços. Essas seções podem ser omitidas em casos onde o nome da função seja informativo o bastante tal que possa ser descrita com uma _doctring_ de uma linha.
+Certos aspectos de uma função devem ser documentados em seções especiais, listados abaixo. Cada seção começa com uma linha de título, a qual termina com dois pontos. Todas as outras seções devem manter uma identação de dois ou quatro espaços. Essas seções podem ser omitidas em casos onde o nome da função seja informativo o bastante tal que possa ser descrita com uma _doctring_ de uma linha.
 
 #### Args
-Lista cada parâmetro pelo nome. Uma descrição deve seguir o nome do parâmetro, e ser separada por uma vírgula seguida de um espaço ou uma nova linha. Se a descrição for muito comprida para caber em uma única linha de 80 caracteres, use uma identação de 2 ou 4 espaços a mais que o nome do parâmetro. A descrição requer os tipos do parâmetro se o código não conter _type hint_. Para esta projeto, sugerimos a utilização de _type hint_.
+Liste cada parâmetro pelo nome. O nome do parâmetro deve ser seguido por uma descrição, que é separada por dois pontos, seguida de um espaço ou uma nova linha. Se a descrição for muito comprida para caber em uma única linha de 80 caracteres, use uma identação de 2 ou 4 espaços a mais que o alinhamento do nome do parâmetro. A descrição requer os tipos do parâmetro se o código não conter _type hint_. Para esta projeto, sugerimos a utilização de _type hint_.
 
 #### Returns
 Descreva o tipo e a semântica do valor retornado. Se a função retorna somente `None`, essa seção não é necessária. Também pode ser omitida se a _dcstring_ começa com a palavra _Retorna_, (por exemplo, `"""Retorna contagem de linhas de uma tabela"""`) e se a sentença inicial é suficiente para descrever o valor retornado. Não use o "estilo NumPy", que frequentemente documenta o retorno de uma tupla como se fosse um retorno de múltiplos valores com nomes individuais (sem mencionar a tupla). Ao invés disso, descreva o valor retornado como: "Retorna a tupla (mat_a, mat_b), onde mat_a é...., e mat_b é..."
