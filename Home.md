@@ -158,7 +158,7 @@ Não use espaços para alinhar tokens verticalmente (aplica-se a `:`, `#`, `=`, 
 
      Sim:
        foo = 1000  # comentário
-       long_name = 2  # comentário que não deveria estar alinhado
+       long_name = 2  # comentário que não deve estar alinhado
 
        dictionary = {
            'foo': 1,
