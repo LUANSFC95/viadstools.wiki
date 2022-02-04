@@ -2,7 +2,7 @@ Welcome to the viadstools wiki!
 
 # Padrão de código (Python)
 
-Aqui temos uma proposta de estruturação de código seguindo o [estilo proposto pelo Google](https://google.github.io/styleguide/pyguide.html). Para auto-formatção de código de acordo com esta proposta, você pode usar o [yapf](https://github.com/google/yapf).
+Aqui temos uma proposta de estruturação de código seguindo o [estilo proposto pelo Google](https://google.github.io/styleguide/pyguide.html). Para auto-formatação de código de acordo com esta proposta, você pode usar o [yapf](https://github.com/google/yapf).
 
 Para verificação de bugs e problemas com estilo de escrita de código, sugerimos a utilização do [Pylint](https://pylint.pycqa.org/en/latest/user_guide/run.html), com as configurações listadas neste [pylintrc](https://google.github.io/styleguide/pylintrc).
 
